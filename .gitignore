@@ -1,0 +1,24 @@
+# Raw market data stays on this machine only
+data_raw/
+*.xlsx
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Local notes (contain machine paths)
+MANIFEST.docx
+
+# Thesis document (not published unless decided)
+thesis/
+
+# New runs of the notebooks (originals are in results_csv/)
+results_rerun/*
+!results_rerun/.gitkeep
+
+# Early version: needs input files that no longer exist
+notebooks/Thesis_case_Pt-delivered.ipynb
+# Unfinished quarterly run (mostly empty)
+results_csv/CoVaR_DF_international_banks_to_BES.csv
+.vscode/
