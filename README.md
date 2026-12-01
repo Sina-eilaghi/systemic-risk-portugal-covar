@@ -6,9 +6,10 @@ Code for my Master's dissertation, *Systemic Risk Indicators – The Case of Por
 Sina Fazlollahzadeh Eilaghi
 
 I use CoVaR and ΔCoVaR (Adrian and Brunnermeier, 2016), estimated with 5% quantile regressions, to
-see how distress spreads between PSI-20 companies, Portuguese banks and international banks. The
-Portuguese banking system, and BES before its resolution, turned out to be more closely linked to
-European banks than to non-European ones.
+see how distress spreads between PSI-20 companies, Portuguese banks and international banks.
+
+A company's own risk turned out to say little about its systemic impact. Pharol (PHR) had the
+highest VaR in the PSI-20 but a low ΔCoVaR, while REN (RENE) had the lowest VaR but a high one.
 
 ![Value at Risk and ΔCoVaR of PSI-20 companies](figures/psi20_delta_covar.png)
 
